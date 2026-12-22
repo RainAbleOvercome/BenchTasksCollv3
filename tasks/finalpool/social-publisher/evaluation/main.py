@@ -1,0 +1,3 @@
+# Evaluation script for social-publisher
+
+print("Evaluation started")
